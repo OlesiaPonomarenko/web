@@ -1,0 +1,18 @@
+body {
+    background-color: black;
+}
+
+#par {
+    margin-top: 300px;
+    font-size: 100px;
+    letter-spacing: 0.01em;
+    background-image:
+            linear-gradient(250deg,
+                #8D0B41,
+                #D39D55,
+                #D6CFB4,
+                #DD88CF);
+    background-clip: text;
+    -webkit-background-clip: text;
+     color: transparent;
+}
